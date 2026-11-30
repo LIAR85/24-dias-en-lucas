@@ -4,3 +4,6 @@
 
 .intro,.completion{max-width:620px;margin:-22px -18px 0}.intro-art,.completion-art{display:block;width:100%;max-height:440px;object-fit:cover}.intro-content{margin:-38px 18px 0;position:relative;background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:22px 18px;box-shadow:0 12px 35px #62472b18}.intro h1{font-size:42px;margin:8px 0 10px}.optional{font-weight:400;color:var(--muted)}.intro-content form{margin-top:18px}.completion-art{height:210px;object-position:center 24%;border-radius:0 0 24px 24px}.completion blockquote{margin:12px 0 18px;padding:16px 18px;border-left:4px solid var(--gold);background:#f5ead8;border-radius:8px;white-space:pre-wrap}
 .saved-action{display:block;margin:12px auto 0}
+
+/* Preserve the complete square cover, including its illustrated title. */
+.intro-art{height:auto;max-height:none;aspect-ratio:1;object-fit:contain}.intro-content{margin:12px 18px 0}
