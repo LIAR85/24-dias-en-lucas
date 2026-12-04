@@ -30,3 +30,6 @@ header .small:before,header .small:after{content:"";display:inline-block;width:2
 nav{max-width:660px;margin:auto;border:0;border-top:1px solid #dfcba9;border-radius:0}nav button.active{background:#e6e8d7;border-radius:14px}
 
 .community-status{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;background:#e9eddf;color:#536740;border:1px solid #cbd4ba}.presence-dot{width:9px;height:9px;border-radius:50%;background:#71885a;box-shadow:0 0 0 4px #71885a20}.community-status .small{font-size:11px}.day .chapter-count{font-size:10px;color:#536740;background:#e7ebdc;border-radius:9px;padding:4px 2px;margin-top:7px;line-height:1.25}
+
+/* Four primary destinations and chapter back navigation. */
+nav button{width:25%;max-width:165px}.back-plan{display:block;margin:0 0 14px;font-size:13px;font-weight:600;max-width:calc(100% - 48px)}
