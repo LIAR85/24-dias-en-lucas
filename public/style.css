@@ -33,3 +33,5 @@ nav{max-width:660px;margin:auto;border:0;border-top:1px solid #dfcba9;border-rad
 
 /* Four primary destinations and chapter back navigation. */
 nav button{width:25%;max-width:165px}.back-plan{display:block;margin:0 0 14px;font-size:13px;font-weight:600;max-width:calc(100% - 48px)}
+
+nav button{width:33.333%;max-width:220px}
